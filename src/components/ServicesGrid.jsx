@@ -81,6 +81,18 @@ export const HexagonWithIcon = ({ title }) => {
             <line x1="8" y1="17" x2="13" y2="17" />
           </g>
         );
+      case 'ИТ-консалтинг и аудит':
+        return <g transform="translate(4.8, 4.8) scale(0.6)" {...iconProps}><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></g>;
+      case 'Автоматизация учета':
+        return <g transform="translate(4.8, 4.8) scale(0.6)" {...iconProps}><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 10l3 3 6-6"/></g>;
+      case 'ИТ-аутсорсинг':
+        return <g transform="translate(4.8, 4.8) scale(0.6)" {...iconProps}><path d="M3 13v-2a9 9 0 0 1 18 0v2M21 17v1a3 3 0 0 1-3 3h-4"/><rect x="3" y="11" width="4" height="7" rx="2"/><rect x="17" y="11" width="4" height="7" rx="2"/></g>;
+      case 'Бизнес-телефония и коммуникации':
+        return <g transform="translate(4.8, 4.8) scale(0.6)" {...iconProps}><path d="M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2Z"/></g>;
+      case 'Продажа 1С':
+        return <g transform="translate(4.8, 4.8) scale(0.6)" {...iconProps}><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 9l2-2v10M17 8a4 4 0 1 0 0 8"/></g>;
+      case 'Битрикс24 для бизнеса':
+        return <g transform="translate(4.8, 4.8) scale(0.6)" {...iconProps}><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></g>;
       default:
         return null;
     }
@@ -108,22 +120,6 @@ export const HexagonWithIcon = ({ title }) => {
     </svg>
   );
 };
-
-export const InfoBlock = () => (
-  <div className="grid grid-cols-2 sm:flex sm:justify-around gap-4 mb-6 text-[#0F2C59]">
-    {[
-      { value: '7', label: 'лет работы' },
-      { value: '23', label: 'клиента' },
-      { value: '197', label: 'проектов' },
-      { value: '12', label: 'бухгалтеров' },
-    ].map((item, index) => (
-      <div key={index} className="text-center p-2">
-        <div className="text-xl sm:text-2xl font-bold">{item.value}</div>
-        <div className="text-xs sm:text-sm font-semibold text-[#D2B471]">{item.label}</div>
-      </div>
-    ))}
-  </div>
-);
 
 export const ServiceCard = ({ title, children }) => (
   <div className="bg-white p-4 rounded-lg border border-[#D2B471]/50 shadow-sm hover:shadow-md transition-shadow">
@@ -243,10 +239,6 @@ export const ServicesGrid = () => (
   <div id="services-grid" className='pt-18 -mt-8'>
     <div className="rounded-xl shadow-2xl bg-white text-black p-6 space-y-6 mx-auto my-8 
       max-w-[90%] w-full border-2 border-[#D2B471] transition-all duration-300 hover:shadow-3xl" >
-      <InfoBlock />
-      
-      <div className="border-b border-[#D2B471]/50 mb-8 mx-4"></div>
-
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {servicesData.map((service, index) => (
           <ServiceCard

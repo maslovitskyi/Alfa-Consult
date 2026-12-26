@@ -30,35 +30,37 @@ const Header = ({ onOpenModal }) => {
             />
           </button>
 
-          {/* Меню — строго по центру экрана */}
-<div className="hidden lg:flex absolute left-1/2 -translate-x-1/2 items-center gap-8 text-white">
-  <Link
-    to="aboutus"
-    smooth={true}
-    duration={500}
-    className="text-lg font-bold cursor-pointer hover:text-[#D2B471] transition-colors whitespace-nowrap"
-  >
-    О нас
-  </Link>
+          {/* Центральное меню */}
+          <div className="hidden lg:flex absolute left-1/2 -translate-x-1/2 items-center gap-8 text-white">
 
-  <Link
-    to="services-grid"
-    smooth={true}
-    duration={500}
-    className="text-lg font-bold cursor-pointer hover:text-[#D2B471] transition-colors whitespace-nowrap"
-  >
-    Услуги
-  </Link>
+            <Link
+              to="aboutus"
+              smooth={true}
+              duration={500}
+              className="text-lg font-bold cursor-pointer hover:text-[#D2B471] transition-colors whitespace-nowrap"
+            >
+              О нас
+            </Link>
 
-  <Link
-    to="vacancies"
-    smooth={true}
-    duration={500}
-    className="text-lg font-bold cursor-pointer hover:text-[#D2B471] transition-colors whitespace-nowrap"
-  >
-    Преимущества
-  </Link>
-</div>
+            <Link
+              to="services-grid"
+              smooth={true}
+              duration={500}
+              className="text-lg font-bold cursor-pointer hover:text-[#D2B471] transition-colors whitespace-nowrap"
+            >
+              Услуги
+            </Link>
+
+            <Link
+              to="vacancies"
+              smooth={true}
+              duration={500}
+              className="text-lg font-bold cursor-pointer hover:text-[#D2B471] transition-colors whitespace-nowrap"
+            >
+              Преимущества
+            </Link>
+
+          </div>
 
           {/* Правая часть */}
           <div className="flex items-center gap-3 md:gap-4">
@@ -76,7 +78,7 @@ const Header = ({ onOpenModal }) => {
 
             </div>
 
-            {/* Кнопка (только ПК) */}
+            {/* Кнопка открытия формы для ПК */}
             <button
               onClick={onOpenModal}
               className="hidden xl:block border-2 border-[#D2B471] text-[#D2B471] px-4 py-2 rounded-lg font-bold hover:bg-[#D2B471] hover:text-[#0F2C59] transition-all whitespace-nowrap"
@@ -84,22 +86,21 @@ const Header = ({ onOpenModal }) => {
               Связаться с нами
             </button>
 
-            {/* QR */}
+            {/* QR-код */}
             <div className="w-9 h-9 md:w-11 md:h-11 bg-white rounded shadow-md overflow-hidden shrink-0 hover:scale-105 transition-transform cursor-pointer">
               <a href="http://vk.ru/audbuhvrn">
-              <img
-                src={qrCode}
-                alt="QR Code"
-                className="w-full h-full object-cover"
-              />
+                <img
+                  src={qrCode}
+                  alt="QR Code"
+                  className="w-full h-full object-cover"
+                />
               </a>
             </div>
 
           </div>
-
         </div>
 
-        {/* Кнопка для мобильных */}
+        {/* Кнопка открытия формы для мобильных устройств */}
         <div className="xl:hidden border-t border-white/10 px-4 py-2 flex justify-center">
 
           <button
